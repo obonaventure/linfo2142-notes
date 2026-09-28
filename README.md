@@ -1,8 +1,6 @@
 # LINFO2142 — Computer Networks Configuration and Management, lecture notes
 
-Community-maintained lecture notes for LINFO2142, derived from the in-class recordings
-and the course slides. Each lesson has its own folder with a Markdown write-up and the
-relevant slide images.
+Community-maintained lecture notes for LINFO2142, derived from the in-class recordings and the course slides. Each lesson has its own folder with a Markdown write-up and the relevant slide images.
 
 ## Structure
 
@@ -19,8 +17,7 @@ notes/
 
 These notes are generated from an automatic transcription of the lecture, then
 cleaned up to remove classroom back-and-forth and keep only the professor's
-explanations. They will contain gaps, rough phrasing, and possibly transcription
-errors — corrections and improvements via pull request are welcome.
+explanations. They will contain gaps, rough phrasing, and possibly transcription errors — corrections and improvements via pull request are welcome.
 
 When editing:
 
